@@ -12,5 +12,8 @@ class DataStoreSettingsRepository @Inject constructor(
     private val dataStore: SettingsDataStore
 ) : SettingsRepository {
     override val themeMode: Flow<ThemeMode> = dataStore.themeMode
+    override val isOnboardingCompleted: Flow<Boolean> = dataStore.isOnboardingCompleted
     override suspend fun setThemeMode(mode: ThemeMode) = dataStore.setThemeMode(mode)
+    override suspend fun setOnboardingCompleted(completed: Boolean) =
+        dataStore.setOnboardingCompleted(completed)
 }

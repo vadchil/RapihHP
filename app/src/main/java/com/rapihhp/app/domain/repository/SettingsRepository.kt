@@ -5,5 +5,7 @@ import kotlinx.coroutines.flow.Flow
 
 interface SettingsRepository {
     val themeMode: Flow<ThemeMode>
+    val isOnboardingCompleted: Flow<Boolean>
     suspend fun setThemeMode(mode: ThemeMode)
+    suspend fun setOnboardingCompleted(completed: Boolean)
 }

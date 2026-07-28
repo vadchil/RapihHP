@@ -17,4 +17,7 @@ interface CleanupRecordDao {
 
     @Query("SELECT COUNT(*) FROM cleanup_records")
     suspend fun count(): Int
+
+    @Query("DELETE FROM cleanup_records")
+    suspend fun deleteAll()
 }

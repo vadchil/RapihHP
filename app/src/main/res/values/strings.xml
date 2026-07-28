@@ -23,4 +23,124 @@
     <string name="root_info_title">Info root</string>
     <string name="root_status_standard">Fitur root tidak tersedia pada edisi standard.</string>
     <string name="root_status_root">Fitur root belum diaktifkan.</string>
+
+    <!-- Onboarding Strings -->
+    <string name="onboarding_title_causes">Kenali penyebab HP lambat</string>
+    <string name="onboarding_description_causes">RapihHP membantu menemukan file besar, file duplikat, unduhan lama, dan aplikasi yang jarang digunakan.</string>
+    <string name="onboarding_title_review">Tidak menghapus diam-diam</string>
+    <string name="onboarding_description_review">Anda selalu dapat meninjau file sebelum menghapusnya. RapihHP tidak akan menghapus file secara otomatis.</string>
+    <string name="onboarding_title_privacy">Privasi lokal</string>
+    <string name="onboarding_description_privacy">Pemindaian dilakukan langsung di perangkat. Nama dan isi file tidak dikirim ke server.</string>
+    <string name="onboarding_page_indicator">%1$d / %2$d</string>
+    <string name="onboarding_save_error">Gagal menyimpan status onboarding. Silakan coba lagi.</string>
+    <string name="action_next">Lanjut</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_start">Mulai</string>
+    <string name="loading_app_settings">Memuat pengaturan aplikasi</string>
+
+    <!-- Dashboard Strings -->
+    <string name="dashboard_storage_total">Total: %1$s</string>
+    <string name="dashboard_storage_used">Terpakai: %1$s</string>
+    <string name="dashboard_storage_free">Tersedia: %1$s</string>
+    <string name="dashboard_storage_status_good">Kondisi Baik</string>
+    <string name="dashboard_storage_status_low">Hampir Penuh</string>
+    <string name="dashboard_storage_status_critical">Kritis</string>
+    <string name="dashboard_last_scan">Pemindaian terakhir: %1$s</string>
+    <string name="dashboard_last_scan_never">Belum pernah</string>
+    <string name="dashboard_scan_button">Pindai Sekarang</string>
+    <string name="dashboard_error_loading">Gagal memuat informasi penyimpanan.</string>
+    <string name="dashboard_loading_storage">Memuat informasi penyimpanan</string>
+    <string name="action_retry">Coba Lagi</string>
+
+    <!-- Recommendation Card Strings -->
+    <string name="recom_storage_full_title">Penyimpanan Kritis</string>
+    <string name="recom_storage_full_desc">Ruang penyimpanan hampir penuh. Meninjau file besar dan unduhan lama dapat membantu menyediakan ruang.</string>
+    <string name="recom_never_scanned_title">Belum Pernah Dipindai</string>
+    <string name="recom_never_scanned_desc">Mulai pemindaian pertama untuk menemukan file yang aman untuk diperiksa.</string>
+    <string name="recom_usage_access_title">Akses Penggunaan Diperlukan</string>
+    <string name="recom_usage_access_desc">Izin Akses Penggunaan (Usage Access) diperlukan secara opsional untuk mendiagnosis aplikasi jarang digunakan.</string>
+    <string name="recom_scan_stale_title">Hasil pemindaian lama</string>
+    <string name="recom_scan_stale_desc">Hasil pemindaian sudah lebih dari tujuh hari. Jalankan pemindaian ulang untuk informasi terbaru.</string>
+
+    <!-- Scan Strings -->
+    <string name="scan_title">Pemindaian penyimpanan</string>
+    <string name="scan_permission_limited">RapihHP hanya dapat memindai media atau folder yang Anda izinkan. Anda tetap dapat menggunakan mode terbatas.</string>
+    <string name="scan_pick_folder">Pindai folder lain</string>
+    <string name="scan_scanning">Sedang memindai</string>
+    <string name="scan_progress_description">Progress pemindaian</string>
+    <string name="scan_current_source">Sumber: %1$s</string>
+    <string name="scan_files_found">File ditemukan: %1$d</string>
+    <string name="scan_bytes_analyzed">Ukuran dianalisis: %1$s</string>
+    <string name="scan_cancel">Batalkan</string>
+    <string name="scan_cancelled_message">Pemindaian dibatalkan. Hasil yang belum lengkap tidak digunakan sebagai rekomendasi akhir.</string>
+    <string name="scan_completed_title">Pemindaian selesai</string>
+    <string name="scan_error_message">Pemindaian belum dapat diselesaikan. Coba lagi atau gunakan folder yang sudah dipilih.</string>
+    <string name="scan_summary_files">Total file: %1$d</string>
+    <string name="scan_summary_bytes">Total ukuran: %1$s</string>
+    <string name="scan_summary_large">File besar</string>
+    <string name="scan_summary_screenshots">Screenshot</string>
+    <string name="scan_summary_downloads">Unduhan</string>
+    <string name="scan_summary_apk">APK</string>
+    <string name="scan_summary_empty">File kosong</string>
+    <string name="scan_source_images">Gambar</string>
+    <string name="scan_source_videos">Video</string>
+    <string name="scan_source_audio">Audio</string>
+    <string name="scan_source_downloads">Unduhan</string>
+    <string name="scan_source_files">File lain</string>
+    <string name="scan_source_saf">Folder pilihan</string>
+    <string name="scan_source_duplicates">Mencari duplikat</string>
+    <string name="scan_summary_duplicate_bytes">Potensi ruang dari duplikat: %1$s</string>
+    <string name="scan_view_duplicates">Lihat duplikat</string>
+
+    <!-- Cleanup Category Strings -->
+    <string name="cleanup_no_scan">Jalankan pemindaian terlebih dahulu untuk melihat file yang dapat ditinjau.</string>
+    <string name="cleanup_category_large">File besar</string>
+    <string name="cleanup_category_screenshots">Screenshot lama</string>
+    <string name="cleanup_category_downloads">Unduhan lama</string>
+    <string name="cleanup_category_apk">APK tersimpan</string>
+    <string name="cleanup_category_empty_files">File kosong</string>
+    <string name="cleanup_category_duplicates">File duplikat</string>
+    <string name="cleanup_duplicates_note">File berikut memiliki isi yang sama persis. Pastikan setidaknya satu salinan tetap disimpan.</string>
+    <string name="cleanup_duplicate_group_summary">%1$d file identik · %2$s per file</string>
+    <string name="cleanup_duplicate_reclaimable">Potensi ruang dibebaskan: %1$s</string>
+    <string name="cleanup_duplicate_keep_badge">Pertahankan</string>
+    <string name="cleanup_category_empty">Tidak ditemukan file pada kategori ini.</string>
+    <string name="cleanup_apk_note">Menghapus APK tersimpan tidak menghapus aplikasi yang sudah terpasang.</string>
+    <string name="cleanup_selection_summary">Dipilih: %1$d file · %2$s</string>
+    <string name="cleanup_sort_biggest">Terbesar</string>
+    <string name="cleanup_sort_smallest">Terkecil</string>
+    <string name="cleanup_sort_newest">Terbaru</string>
+    <string name="cleanup_sort_oldest">Terlama</string>
+    <string name="cleanup_sort_name">Nama</string>
+    <string name="cleanup_filter_all">Semua</string>
+    <string name="cleanup_filter_video">Video</string>
+    <string name="cleanup_filter_image">Gambar</string>
+    <string name="cleanup_filter_audio">Audio</string>
+    <string name="cleanup_filter_document">Dokumen</string>
+    <string name="cleanup_filter_archive">Arsip</string>
+    <string name="cleanup_filter_apk">APK</string>
+    <string name="cleanup_filter_other">Lainnya</string>
+    <string name="cleanup_review_action">Tinjau pilihan</string>
+    <string name="cleanup_review_title">Tinjau file</string>
+    <string name="cleanup_review_summary">%1$d file dipilih · %2$s</string>
+    <string name="cleanup_review_warning">File akan diproses hanya setelah konfirmasi Anda dan dialog sistem bila diperlukan.</string>
+    <string name="cleanup_confirm_title">Konfirmasi pembersihan</string>
+    <string name="cleanup_confirm_message">RapihHP akan memproses file yang dipilih. Beberapa item mungkin dipindahkan ke sampah, bukan langsung membebaskan ruang.</string>
+    <string name="cleanup_confirm_action">Proses pilihan</string>
+    <string name="cleanup_result_title">Hasil pembersihan</string>
+    <string name="cleanup_result_requested">Diminta: %1$d file</string>
+    <string name="cleanup_result_trashed">Dipindahkan ke sampah: %1$d</string>
+    <string name="cleanup_result_deleted">Dihapus permanen: %1$d</string>
+    <string name="cleanup_result_missing">Sudah tidak ditemukan: %1$d</string>
+    <string name="cleanup_result_cancelled">Dibatalkan: %1$d</string>
+    <string name="cleanup_result_permission">Izin dicabut: %1$d</string>
+    <string name="cleanup_result_failed">Gagal: %1$d</string>
+    <string name="cleanup_result_trashed_bytes">Ukuran dipindahkan ke sampah: %1$s</string>
+    <string name="cleanup_result_reclaimed_bytes">Ruang benar-benar dibebaskan: %1$s</string>
+    <string name="cleanup_result_done">Selesai</string>
+    <string name="cleanup_history_title">Riwayat pembersihan</string>
+    <string name="cleanup_history_empty">Belum ada riwayat pembersihan.</string>
+    <string name="cleanup_history_items">Item: %1$d</string>
+    <string name="cleanup_history_reclaimed">Ruang dibebaskan: %1$s</string>
+    <string name="cleanup_history_clear">Hapus Riwayat</string>
 </resources>

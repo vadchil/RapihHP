@@ -6,23 +6,27 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.rapihhp.app.feature.apps.AppsScreen
+import com.rapihhp.app.feature.cleanup.CleanupCategory
 import com.rapihhp.app.feature.cleanup.CleanupScreen
 import com.rapihhp.app.feature.dashboard.DashboardScreen
+import com.rapihhp.app.feature.scan.ScanScreen
 import com.rapihhp.app.feature.settings.SettingsScreen
 
 @Composable
 fun RapihHpNavHost(
     navController: NavHostController,
     modifier: Modifier = Modifier,
-    startDestination: String = TopLevelDestination.HOME.route
+    startDestination: String = TopLevelDestination.HOME.route,
 ) {
     NavHost(
         navController = navController,
         startDestination = startDestination,
-        modifier = modifier
+        modifier = modifier,
     ) {
         composable(TopLevelDestination.HOME.route) {
-            DashboardScreen()
+            DashboardScreen(
+                onScanClick = { navController.navigate("scan") },
+            )
         }
         composable(TopLevelDestination.CLEAN.route) {
             CleanupScreen()
@@ -32,6 +36,15 @@ fun RapihHpNavHost(
         }
         composable(TopLevelDestination.SETTINGS.route) {
             SettingsScreen()
+        }
+        composable("scan") {
+            ScanScreen(
+                onNavigateBack = { navController.popBackStack() },
+                onViewDuplicates = { navController.navigate("duplicates") },
+            )
+        }
+        composable("duplicates") {
+            CleanupScreen(initialCategory = CleanupCategory.DUPLICATES)
         }
     }
 }
