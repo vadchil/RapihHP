@@ -31,19 +31,16 @@ jobs:
 
       - name: Generate Checksums
         run: |
-          cd app/build/outputs/apk/standard/release/
-          sha256sum app-standard-release-unsigned.apk > app-standard-release-sha256.txt || true
-          cd ../../../../../
-          cd app/build/outputs/apk/root/release/
-          sha256sum app-root-release-unsigned.apk > app-root-release-sha256.txt || true
+          cd "$GITHUB_WORKSPACE"
+          mkdir -p release-artifacts
+          cp app/build/outputs/apk/standard/release/*.apk release-artifacts/ || true
+          cp app/build/outputs/apk/root/release/*.apk release-artifacts/ || true
+          cd release-artifacts
+          sha256sum *.apk > sha256sum.txt
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          files: |
-            app/build/outputs/apk/standard/release/*.apk
-            app/build/outputs/apk/root/release/*.apk
-            app/build/outputs/apk/standard/release/*.txt
-            app/build/outputs/apk/root/release/*.txt
+          files: release-artifacts/*
           draft: false
           prerelease: false
