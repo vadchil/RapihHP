@@ -1,8 +1,10 @@
-package com.rapihhp.app.feature.settings
+﻿package com.rapihhp.app.feature.settings
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.rapihhp.app.core.model.ScheduledScanInterval
 import com.rapihhp.app.core.ui.theme.ThemeMode
+import com.rapihhp.app.data.work.ScheduledScanScheduler
 import com.rapihhp.app.domain.repository.SettingsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.CancellationException
@@ -21,6 +23,7 @@ sealed interface SettingsUiState {
         val isOnboardingCompleted: Boolean,
         val isSavingOnboarding: Boolean,
         val onboardingSaveFailed: Boolean,
+        val scheduledScanInterval: ScheduledScanInterval = ScheduledScanInterval.DISABLED,
     ) : SettingsUiState
 }
 
@@ -33,6 +36,7 @@ private enum class OnboardingWriteState {
 @HiltViewModel
 class SettingsViewModel @Inject constructor(
     private val settingsRepository: SettingsRepository,
+    private val scheduledScanScheduler: ScheduledScanScheduler,
 ) : ViewModel() {
     private val onboardingWriteState = MutableStateFlow(OnboardingWriteState.Idle)
 
@@ -46,12 +50,14 @@ class SettingsViewModel @Inject constructor(
         settingsRepository.themeMode,
         settingsRepository.isOnboardingCompleted,
         onboardingWriteState,
-    ) { themeMode, isOnboardingCompleted, writeState ->
+        settingsRepository.scheduledScanInterval,
+    ) { themeMode, isOnboardingCompleted, writeState, scanInterval ->
         SettingsUiState.Ready(
             themeMode = themeMode,
             isOnboardingCompleted = isOnboardingCompleted,
             isSavingOnboarding = writeState == OnboardingWriteState.Saving,
             onboardingSaveFailed = writeState == OnboardingWriteState.Failed,
+            scheduledScanInterval = scanInterval,
         )
     }.stateIn(
         scope = viewModelScope,
@@ -62,6 +68,13 @@ class SettingsViewModel @Inject constructor(
     fun setThemeMode(mode: ThemeMode) {
         viewModelScope.launch {
             settingsRepository.setThemeMode(mode)
+        }
+    }
+
+    fun setScheduledScanInterval(interval: ScheduledScanInterval) {
+        viewModelScope.launch {
+            settingsRepository.setScheduledScanInterval(interval)
+            scheduledScanScheduler.schedule(interval)
         }
     }
 

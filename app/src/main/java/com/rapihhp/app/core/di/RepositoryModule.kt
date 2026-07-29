@@ -1,8 +1,10 @@
 package com.rapihhp.app.core.di
 
 import com.rapihhp.app.data.repository.DataStoreSettingsRepository
+import com.rapihhp.app.data.repository.DefaultAppUsageRepository
 import com.rapihhp.app.data.repository.DefaultCleanupRepository
 import com.rapihhp.app.data.repository.DefaultScanRepository
+import com.rapihhp.app.domain.repository.AppUsageRepository
 import com.rapihhp.app.domain.repository.CleanupRepository
 import com.rapihhp.app.domain.repository.ScanRepository
 import com.rapihhp.app.domain.repository.SettingsRepository
@@ -28,4 +30,9 @@ abstract class RepositoryModule {
     abstract fun bindCleanupRepository(
         implementation: DefaultCleanupRepository,
     ): CleanupRepository
+
+    @Binds
+    abstract fun bindAppUsageRepository(
+        implementation: DefaultAppUsageRepository,
+    ): AppUsageRepository
 }

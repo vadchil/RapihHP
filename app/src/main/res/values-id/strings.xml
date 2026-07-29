@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">RapihHP</string>
     <string name="nav_home">Beranda</string>
@@ -101,12 +101,12 @@
     <string name="cleanup_category_empty_files">File kosong</string>
     <string name="cleanup_category_duplicates">File duplikat</string>
     <string name="cleanup_duplicates_note">File berikut memiliki isi yang sama persis. Pastikan setidaknya satu salinan tetap disimpan.</string>
-    <string name="cleanup_duplicate_group_summary">%1$d file identik · %2$s per file</string>
+    <string name="cleanup_duplicate_group_summary">%1$d file identik Â· %2$s per file</string>
     <string name="cleanup_duplicate_reclaimable">Potensi ruang dibebaskan: %1$s</string>
     <string name="cleanup_duplicate_keep_badge">Pertahankan</string>
     <string name="cleanup_category_empty">Tidak ditemukan file pada kategori ini.</string>
     <string name="cleanup_apk_note">Menghapus APK tersimpan tidak menghapus aplikasi yang sudah terpasang.</string>
-    <string name="cleanup_selection_summary">Dipilih: %1$d file · %2$s</string>
+    <string name="cleanup_selection_summary">Dipilih: %1$d file Â· %2$s</string>
     <string name="cleanup_sort_biggest">Terbesar</string>
     <string name="cleanup_sort_smallest">Terkecil</string>
     <string name="cleanup_sort_newest">Terbaru</string>
@@ -122,7 +122,7 @@
     <string name="cleanup_filter_other">Lainnya</string>
     <string name="cleanup_review_action">Tinjau pilihan</string>
     <string name="cleanup_review_title">Tinjau file</string>
-    <string name="cleanup_review_summary">%1$d file dipilih · %2$s</string>
+    <string name="cleanup_review_summary">%1$d file dipilih Â· %2$s</string>
     <string name="cleanup_review_warning">File akan diproses hanya setelah konfirmasi Anda dan dialog sistem bila diperlukan.</string>
     <string name="cleanup_confirm_title">Konfirmasi pembersihan</string>
     <string name="cleanup_confirm_message">RapihHP akan memproses file yang dipilih. Beberapa item mungkin dipindahkan ke sampah, bukan langsung membebaskan ruang.</string>
@@ -143,4 +143,51 @@
     <string name="cleanup_history_items">Item: %1$d</string>
     <string name="cleanup_history_reclaimed">Ruang dibebaskan: %1$s</string>
     <string name="cleanup_history_clear">Hapus Riwayat</string>
+    <!-- Apps Screen Strings -->
+    <string name="apps_usage_access_missing">Usage Access belum diberikan.</string>
+    <string name="apps_usage_access_explanation">Izinkan akses untuk melihat pola penggunaan aplikasi dan mengidentifikasi aplikasi yang jarang digunakan.</string>
+    <string name="apps_open_settings">Buka Pengaturan</string>
+    <string name="apps_action_unavailable">Tindakan tidak dapat dibuka.</string>
+    <string name="apps_category_all">Semua (%1$d)</string>
+    <string name="apps_category_unused_90">Tidak digunakan 90 hari</string>
+    <string name="apps_category_unused_30">Tidak digunakan 30 hari</string>
+    <string name="apps_category_frequently_used">Sering digunakan</string>
+    <string name="apps_category_unavailable">Usage data tidak tersedia</string>
+    <string name="apps_foreground_30_days">Total 30 hari: %1$s</string>
+    <string name="apps_last_used_today">Terakhir digunakan: Hari ini</string>
+    <string name="apps_last_used_days">Terakhir: %1$d hari lalu</string>
+    <string name="apps_usage_unavailable">Data penggunaan tidak tersedia</string>
+    <string name="apps_empty">Tidak ada aplikasi yang ditemukan.</string>
+    <string name="apps_error_loading">Gagal memuat data penggunaan aplikasi.</string>
+    <string name="apps_icon_description">Ikon aplikasi %1$s</string>
+    <string name="apps_detail_description">Buka detail aplikasi %1$s</string>
+    <string name="apps_uninstall_description">Copot pemasangan %1$s</string>
+    <string name="apps_duration_hours_minutes">%1$dj %2$dm</string>
+    <string name="apps_duration_minutes">%1$dm</string>
+    <!-- Scheduled Scan Strings -->
+    <string name="notification_channel_scheduled_scan">Pemindaian Berkala</string>
+    <string name="scheduled_scan_notification_body">RapihHP menemukan file yang dapat ditinjau. Ketuk untuk melihat hasil.</string>
+    <string name="scheduled_scan_title">Pemindaian berkala</string>
+    <string name="scheduled_scan_disabled">Mati</string>
+    <string name="scheduled_scan_weekly">Mingguan</string>
+    <string name="scheduled_scan_biweekly">Dua mingguan</string>
+    <string name="scheduled_scan_monthly">Bulanan</string>
+    <!-- Root Cache Strings -->
+    <string name="root_cache_title">Root Cache Cleaner</string>
+    <string name="root_warning_title">Peringatan Root</string>
+    <string name="root_warning_message">Fitur root memiliki akses lebih dalam ke perangkat. Kesalahan penghapusan dapat menyebabkan kehilangan data. RapihHP hanya akan membersihkan target yang Anda pilih.</string>
+    <string name="root_checking_status">Memeriksa status root\u2026</string>
+    <string name="root_not_granted">Root belum diberikan. Izinkan akses root untuk melanjutkan.</string>
+    <string name="root_denied">Akses root ditolak.</string>
+    <string name="root_error">Terjadi kesalahan saat memeriksa status root.</string>
+    <string name="root_analyzing_caches">Menganalisis cache aplikasi\u2026</string>
+    <string name="root_no_caches_found">Tidak ditemukan cache yang dapat dibersihkan.</string>
+    <string name="root_selected_summary">Dipilih: %1\ target \u00B7 %2\</string>
+    <string name="root_hold_to_clean_button">Tahan untuk Bersihkan Cache</string>
+    <string name="root_hold_to_confirm_progress">Menahan\u2026 %1\%%</string>
+    <string name="root_cleaning_in_progress">Membersihkan\u2026</string>
+    <string name="root_cache_nav">Root Cache</string>
 </resources>
+
+
+
